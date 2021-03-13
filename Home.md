@@ -4,9 +4,11 @@ Welcome to the Attendance wiki! <br>
 
 
 テーブル定義のテスト<br>
-Attendance
-![attendance](https://user-images.githubusercontent.com/74485344/111037017-a46b7080-8465-11eb-8afc-71696c09e37d.png)
+
+Attendance<br>
+![attendance (2)](https://user-images.githubusercontent.com/74485344/111037312-d3361680-8466-11eb-8091-44d682070a6a.png)
 
 siteuser<br>
-![username](https://user-images.githubusercontent.com/74485344/111037023-ab927e80-8465-11eb-904f-e680ffa11648.png)
+![siteuser](https://user-images.githubusercontent.com/74485344/111037316-d7623400-8466-11eb-96dd-fd7401be6bbb.png)
+
 
